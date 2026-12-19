@@ -16,4 +16,5 @@ A React + Vite survey campaign builder with Content and Styling tabs and an inst
 - dist/ - Production build output
 
 ## Deployment
-- Live URL: add-your-vercel-or-netlify-url
+- Live URL: https://tumhara-live-url.vercel.app
+
